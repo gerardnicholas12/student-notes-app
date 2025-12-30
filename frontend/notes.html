@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="top-bar">
+    <h2>Student Notes</h2>
+    <div class="user-info">
+      <span id="username">Signed in as student</span>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="dashboard">
+
+    <!-- LEFT: Create / Edit Note -->
+    <div class="left-panel">
+      <h3 id="form-title">Write Your Notes</h3>
+
+      <input id="title" placeholder="Note title">
+      <textarea id="content" placeholder="Write your note here..."></textarea>
+
+      <button id="submit-btn" onclick="createNote()">Post Note</button>
+      <button id="cancel-btn" onclick="cancelEdit()" style="display:none;">Cancel</button>
+    </div>
+
+    <!-- RIGHT: Notes List -->
+    <div class="right-panel">
+      <h3>Uploaded Notes</h3>
+      <div id="notes"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

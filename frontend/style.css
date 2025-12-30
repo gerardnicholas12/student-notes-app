@@ -1,0 +1,225 @@
+/* ================= GLOBAL ================= */
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* ================= LOGIN PAGE ================= */
+.login-body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  background: white;
+  width: 350px;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.login-card h2 {
+  margin-bottom: 25px;
+  color: #4a148c;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.login-card button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  background: #5e35b1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  background: #4527a0;
+}
+
+#error {
+  margin-top: 12px;
+  color: red;
+  font-size: 14px;
+}
+
+/* ================= DASHBOARD ================= */
+body {
+  margin: 0;
+  background: #f4f5fb;
+}
+
+/* Top Bar */
+.top-bar {
+  background: #5e35b1;
+  color: white;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-info button {
+  background: white;
+  color: #5e35b1;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.user-info button:hover {
+  background: #ede7f6;
+}
+
+/* Layout */
+.dashboard {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 20px;
+  padding: 25px;
+}
+
+/* Left Panel */
+.left-panel {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.left-panel h3 {
+  margin-bottom: 15px;
+  color: #4a148c;
+}
+
+.left-panel input,
+.left-panel textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.left-panel textarea {
+  height: 150px;
+  resize: none;
+}
+
+.left-panel button {
+  width: 100%;
+  padding: 12px;
+  background: #5e35b1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.left-panel button:hover {
+  background: #4527a0;
+}
+
+/* Cancel button */
+#cancel-btn {
+  margin-top: 10px;
+  background: #9e9e9e;
+}
+
+#cancel-btn:hover {
+  background: #757575;
+}
+
+/* Right Panel */
+.right-panel {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.right-panel h3 {
+  margin-bottom: 15px;
+  color: #4a148c;
+}
+
+/* Note Card */
+.note {
+  background: #f9f9ff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.note h4 {
+  margin: 0;
+}
+
+.note p {
+  margin: 8px 0;
+}
+
+.note small {
+  color: #666;
+}
+
+/* Note Actions */
+.actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.actions button {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.edit {
+  background: #ffd54f;
+}
+
+.edit:hover {
+  background: #ffca28;
+}
+
+.delete {
+  background: #ef5350;
+  color: white;
+}
+
+.delete:hover {
+  background: #e53935;
+}
